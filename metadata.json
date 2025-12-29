@@ -1,0 +1,8 @@
+
+{
+  "name": "RDM Pro - Sistem Informasi Madrasah Modern",
+  "description": "A powerful, fully-featured Madrasah information management system with smart grading, student analytics, and automated report card generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
